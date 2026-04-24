@@ -1,0 +1,12 @@
+class Ternary {
+    public static int abs(int x) {
+        return x < 0 ? -x : x;
+    }
+    public static void main(String[] args) {
+        System.out.println(abs(-7));
+        System.out.println(abs(7));
+        int n = 15;
+        int kind = n % 3 == 0 ? (n % 5 == 0 ? 1 : 2) : (n % 5 == 0 ? 3 : 4);
+        System.out.println(kind);
+    }
+}

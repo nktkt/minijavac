@@ -1,0 +1,25 @@
+class Combined {
+    public static int abs(int x) {
+        if (x < 0) {
+            return -x;
+        }
+        return x;
+    }
+
+    public static void main(String[] args) {
+        System.out.println("=== abs demo ===");
+        for (int i = -3; i <= 3; i = i + 1) {
+            if (i < 0) {
+                System.out.println("negative");
+            } else {
+                if (i == 0) {
+                    System.out.println("zero");
+                } else {
+                    System.out.println("positive");
+                }
+            }
+            System.out.println(abs(i));
+        }
+        System.out.println("=== done ===");
+    }
+}

@@ -1,0 +1,24 @@
+class Arrays {
+    public static int sum(int[] xs) {
+        int total = 0;
+        int i = 0;
+        while (i < xs.length) {
+            total = total + xs[i];
+            i = i + 1;
+        }
+        return total;
+    }
+
+    public static void main(String[] args) {
+        int n = 10;
+        int[] squares = new int[n];
+        for (int i = 0; i < n; i = i + 1) {
+            squares[i] = i * i;
+        }
+        for (int i = 0; i < n; i = i + 1) {
+            System.out.println(squares[i]);
+        }
+        System.out.println("sum of squares:");
+        System.out.println(sum(squares));
+    }
+}

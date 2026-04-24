@@ -1,0 +1,10 @@
+class Concat {
+    public static void main(String[] args) {
+        int n = 42;
+        boolean ok = true;
+        System.out.println("n=" + n);
+        System.out.println("ok=" + ok + " n=" + n);
+        System.out.println("sum=" + (1 + 2 + 3));
+        System.out.println(1 + 2 + "=three");
+    }
+}

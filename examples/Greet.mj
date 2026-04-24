@@ -1,0 +1,13 @@
+class Greet {
+    public static void main(String[] args) {
+        System.out.println("hello, world");
+        int n = 3;
+        int i = 0;
+        while (i < n) {
+            System.out.println("iteration:");
+            System.out.println(i);
+            i = i + 1;
+        }
+        System.out.println("done\tok");
+    }
+}

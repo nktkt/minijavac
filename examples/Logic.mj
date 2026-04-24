@@ -1,0 +1,13 @@
+class Logic {
+    public static void main(String[] args) {
+        int a = 7;
+        int b = 3;
+        boolean gt = a > b;
+        boolean eq = a == b;
+        boolean cmp = !eq && gt;
+        System.out.println(gt);
+        System.out.println(eq);
+        System.out.println(cmp);
+        System.out.println(a - b * 2);
+    }
+}

@@ -1,0 +1,34 @@
+class LinearSearch {
+    public static int indexOf(int[] xs, int target) {
+        for (int i = 0; i < xs.length; i = i + 1) {
+            if (xs[i] == target) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    public static void main(String[] args) {
+        int[] data = new int[5];
+        data[0] = 10;
+        data[1] = 42;
+        data[2] = 7;
+        data[3] = 99;
+        data[4] = 3;
+
+        System.out.println("=== search demo ===");
+        int found = 0;
+        for (int q = 0; q < 5; q = q + 1) {
+            int target = data[q];
+            int idx = indexOf(data, target);
+            System.out.println(target);
+            System.out.println(idx);
+            if (idx < 0) {
+                break;
+            }
+            found = found + 1;
+        }
+        System.out.println("found total:");
+        System.out.println(found);
+    }
+}

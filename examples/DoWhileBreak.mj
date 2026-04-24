@@ -1,0 +1,16 @@
+class DoWhileBreak {
+    public static void main(String[] args) {
+        int i = 0;
+        do {
+            i++;
+            if (i == 3) {
+                continue;     // skip the println below; still loop
+            }
+            if (i == 6) {
+                break;        // exit
+            }
+            System.out.println(i);
+        } while (i < 100);
+        System.out.println("after: " + i);
+    }
+}
